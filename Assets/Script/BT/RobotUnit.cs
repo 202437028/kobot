@@ -34,7 +34,7 @@ public class RobotUnit : MonoBehaviour
     void Start()
     {
         agent.SetVariableValue("Leader", formation.gameObject);
-        SetMode(RobotMode.Follow);
+        SetMode(battery.IsEmpty ? RobotMode.Sleep : RobotMode.Follow); // 電池切れで生まれたらスリープから
     }
 
     void OnDepleted() => SetMode(RobotMode.Sleep);
