@@ -13,6 +13,7 @@ GameObject:
   - component: {fileID: 1676584668918387758}
   - component: {fileID: 1698840060347369506}
   - component: {fileID: 226280110957757089}
+  - component: {fileID: 6572470350289127917}
   m_Layer: 7
   m_Name: LandRobot
   m_TagString: Untagged
@@ -151,3 +152,15 @@ MonoBehaviour:
           m_Value1: 7353545555562888197
         Name: Leader
         m_Value: {fileID: 0}
+--- !u!114 &6572470350289127917
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1648564193214261303}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: bb50a78e341ef0a47bb70595637a6b65, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::RobotUnit
