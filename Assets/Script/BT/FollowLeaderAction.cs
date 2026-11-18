@@ -25,7 +25,6 @@ public partial class FollowLeaderAction : Action
         formation = Leader.Value.GetComponent<RobotFormation>();
         if (formation == null) return Status.Failure;
 
-        formation.Join(Self.Value); // 仮：後でMetaAIの担当に移す
         return Status.Running;
     }
 
