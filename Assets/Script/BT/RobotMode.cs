@@ -5,5 +5,6 @@ using Unity.Behavior;
 public enum RobotMode
 {
 	Follow,
-	Attack
+	Attack,
+	Sleep
 }
