@@ -13,6 +13,7 @@ GameObject:
   - component: {fileID: 4543655661255278953}
   - component: {fileID: 7442716799657309838}
   - component: {fileID: 3626206855064001478}
+  - component: {fileID: 7833250046341168051}
   m_Layer: 8
   m_Name: GroundEnemy
   m_TagString: Untagged
@@ -126,3 +127,18 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::EnemyHealth
   max: 100
+--- !u!114 &7833250046341168051
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 8630839318575283577}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 517d8d9d954cd784e9d5ca50739c1fad, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::EnemyPurge
+  robotPrefab: {fileID: 1648564193214261303, guid: 30d3bfb9e8554f74ab7103c1b5d1d84a, type: 3}
+  robotCount: 1
+  spreadRadius: 1

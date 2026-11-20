@@ -14,6 +14,7 @@ public class Battery : MonoBehaviour
 
     public event Action Depleted;  // 電力が0になった瞬間
     public event Action Recharged; // 0から回復した瞬間
+    public void Deplete() => CurrentPower = 0f; // パージ直後の「電池切れで出現」に使う
 
     void Awake()
     {
