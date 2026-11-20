@@ -47,14 +47,11 @@ public class PlayerCommand : MonoBehaviour
         }
     }
 
+    [SerializeField] MetaAI metaAI;
+
     void AttackCurrentTarget()
     {
         EnemyHealth target = targetSelector.Current;
-        if (target == null) return;
-
-        foreach (RobotUnit robot in FindObjectsByType<RobotUnit>(FindObjectsSortMode.None))
-        {
-            if (robot.Mode == RobotMode.Follow) robot.AttackTarget(target.gameObject);
-        }
+        if (target != null) metaAI.Dispatch(target.gameObject);
     }
 }

@@ -8,6 +8,8 @@ public class RobotUnit : MonoBehaviour
     RobotFormation formation;
     Battery battery;
     EnemyHealth targetHealth;
+    [SerializeField] RobotType type = RobotType.Land;
+    public RobotType Type => type;
 
     public RobotMode Mode { get; private set; }
 
