@@ -242,7 +242,7 @@ PrefabInstance:
     m_Modifications:
     - target: {fileID: 138005359909140359, guid: a9e4618efa7450d4eb3693a3132cd070, type: 3}
       propertyPath: m_LocalPosition.x
-      value: 7.06337
+      value: 0.53
       objectReference: {fileID: 0}
     - target: {fileID: 138005359909140359, guid: a9e4618efa7450d4eb3693a3132cd070, type: 3}
       propertyPath: m_LocalPosition.y
@@ -250,7 +250,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 138005359909140359, guid: a9e4618efa7450d4eb3693a3132cd070, type: 3}
       propertyPath: m_LocalPosition.z
-      value: -1.17086
+      value: 6.084
       objectReference: {fileID: 0}
     - target: {fileID: 138005359909140359, guid: a9e4618efa7450d4eb3693a3132cd070, type: 3}
       propertyPath: m_LocalRotation.w
@@ -743,7 +743,7 @@ PrefabInstance:
     m_Modifications:
     - target: {fileID: 138005359909140359, guid: a9e4618efa7450d4eb3693a3132cd070, type: 3}
       propertyPath: m_LocalPosition.x
-      value: 8.06337
+      value: -6.66
       objectReference: {fileID: 0}
     - target: {fileID: 138005359909140359, guid: a9e4618efa7450d4eb3693a3132cd070, type: 3}
       propertyPath: m_LocalPosition.y
@@ -906,7 +906,10 @@ PrefabInstance:
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
-    m_AddedComponents: []
+    m_AddedComponents:
+    - targetCorrespondingSourceObject: {fileID: 7191311191926645064, guid: 93fa3085a76d7fb4284a5113ae29bd5b, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 0}
   m_SourcePrefab: {fileID: 100100000, guid: 93fa3085a76d7fb4284a5113ae29bd5b, type: 3}
 --- !u!1660057539 &9223372036854775807
 SceneRoots:
