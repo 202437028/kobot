@@ -1,7 +1,7 @@
 using System;
 using UnityEngine;
 
-public class Battery : MonoBehaviour
+public class Battery : MonoBehaviour, IHittable
 {
     [SerializeField] float max = 100f;
     [SerializeField] float drainPerSec = 20f; // テスト用に速め（5秒で空）。本番で調整
@@ -15,6 +15,21 @@ public class Battery : MonoBehaviour
     public event Action Depleted;  // 電力が0になった瞬間
     public event Action Recharged; // 0から回復した瞬間
     public void Deplete() => CurrentPower = 0f; // パージ直後の「電池切れで出現」に使う
+        [SerializeField, Range(0f, 1f)] float hitDamageRatio = 0.4f; // 被弾1回で、最大電力の何割を失うか
+
+    public event Action Hit; // ひるみ演出などに使う
+
+    public void TakeHit()
+    {
+        if (IsEmpty) return;
+
+        CurrentPower = Mathf.Max(0f, CurrentPower - max * hitDamageRatio);
+        Hit?.Invoke();
+        if (IsEmpty) Depleted?.Invoke();
+    }
+
+    [ContextMenu("Test Hit")]
+    void TestHit() => TakeHit(); // 確認用：Inspectorから被弾させる
 
     void Awake()
     {

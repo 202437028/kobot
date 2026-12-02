@@ -357,6 +357,7 @@ GameObject:
   - component: {fileID: 5287126022001510797}
   - component: {fileID: 2206890163507843032}
   - component: {fileID: 6078188126129449015}
+  - component: {fileID: -8656188494754797302}
   m_Layer: 6
   m_Name: Player
   m_TagString: Player
@@ -573,6 +574,20 @@ MonoBehaviour:
   metaAI: {fileID: 2206890163507843032}
   label: {fileID: 8669871484449127786}
   heightOffset: 0.3
+--- !u!114 &-8656188494754797302
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 7791820494385563355}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: f3d0a1de43f1d9846b49ac4a43588d97, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::PlayerHealth
+  maxHearts: 3
+  invincibleTime: 1
 --- !u!1 &8000263366423056720
 GameObject:
   m_ObjectHideFlags: 0

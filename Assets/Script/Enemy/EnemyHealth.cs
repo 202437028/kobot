@@ -8,8 +8,8 @@ public class EnemyHealth : MonoBehaviour
     public float CurrentHp { get; private set; }
     public float Ratio => CurrentHp / max;
     public bool IsDead => CurrentHp <= 0f;
-
     public event Action Died;
+    public event Action Damaged;
 
     void Awake() => CurrentHp = max;
 
