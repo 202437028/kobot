@@ -1,5 +1,4 @@
 using System;
-using System.Collections.Generic;
 using Unity.Behavior;
 using UnityEngine;
 using Action = Unity.Behavior.Action;
@@ -13,9 +12,6 @@ public partial class AreaAttackAction : Action
 
     const float Radius = 2.5f;
     const float TelegraphTime = 0.8f; // 予兆の長さ：この間に引くか押し切るかを判断する
-
-    readonly Collider[] hits = new Collider[32];
-    readonly HashSet<IHittable> alreadyHit = new();
 
     EnemyTelegraph telegraph;
     float startTime;
@@ -35,22 +31,9 @@ public partial class AreaAttackAction : Action
         telegraph.Show(Radius, progress);
         if (progress < 1f) return Status.Running; // 予兆中
 
-        HitEverythingInRange();
+        AreaHit.HitAround(Self.Value.transform.position, Radius);
         return Status.Success;
     }
 
     protected override void OnEnd() => telegraph?.Hide(); // 中断されたときも円を消す
-
-    void HitEverythingInRange()
-    {
-        alreadyHit.Clear(); // 1体に複数のColliderがあっても、1回だけ当てる
-        int mask = LayerMask.GetMask("Robot", "Player");
-        int count = Physics.OverlapSphereNonAlloc(Self.Value.transform.position, Radius, hits, mask);
-
-        for (int i = 0; i < count; i++)
-        {
-            IHittable target = hits[i].GetComponentInParent<IHittable>();
-            if (target != null && alreadyHit.Add(target)) target.TakeHit();
-        }
-    }
 }

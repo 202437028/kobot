@@ -3,21 +3,24 @@ using UnityEngine;
 
 public class EnemyHealth : MonoBehaviour
 {
-    [SerializeField] float max = 100f;
+    [SerializeField] float maxHp = 100f;
 
     public float CurrentHp { get; private set; }
-    public float Ratio => CurrentHp / max;
+    public float Ratio => CurrentHp / maxHp;
+    public float MaxHp => maxHp;
     public bool IsDead => CurrentHp <= 0f;
+
     public event Action Died;
     public event Action Damaged;
 
-    void Awake() => CurrentHp = max;
+    void Awake() => CurrentHp = maxHp;
 
     public void TakeDamage(float amount)
     {
-        if (IsDead) return; // 死亡後の追撃で、Diedが2回呼ばれるのを防ぐ
+        if (IsDead) return;
 
         CurrentHp = Mathf.Max(0f, CurrentHp - amount);
+        Damaged?.Invoke();
         if (IsDead) Died?.Invoke();
     }
 }
