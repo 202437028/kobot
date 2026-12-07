@@ -10,10 +10,11 @@ public partial class AreaAttackAction : Action
 {
     [SerializeReference] public BlackboardVariable<GameObject> Self;
 
-    const float Radius = 2.5f;
-    const float TelegraphTime = 0.8f; // 予兆の長さ：この間に引くか押し切るかを判断する
+    const float ReachBeyondBody = 1.5f;
+    const float TelegraphTime = 0.8f;
 
     EnemyTelegraph telegraph;
+    float radius;
     float startTime;
 
     protected override Status OnStart()
@@ -21,6 +22,8 @@ public partial class AreaAttackAction : Action
         telegraph = Self.Value.GetComponent<EnemyTelegraph>();
         if (telegraph == null) return Status.Failure;
 
+        Vector3 ext = Self.Value.GetComponent<Collider>().bounds.extents;
+        radius = Mathf.Max(ext.x, ext.z) + ReachBeyondBody; // 通常の敵：1 + 1.5 = 2.5
         startTime = Time.time;
         return Status.Running;
     }
@@ -28,10 +31,10 @@ public partial class AreaAttackAction : Action
     protected override Status OnUpdate()
     {
         float progress = (Time.time - startTime) / TelegraphTime;
-        telegraph.Show(Radius, progress);
+        telegraph.Show(radius, progress);
         if (progress < 1f) return Status.Running; // 予兆中
 
-        AreaHit.HitAround(Self.Value.transform.position, Radius);
+        AreaHit.HitAround(Self.Value.transform.position, radius);
         return Status.Success;
     }
 
