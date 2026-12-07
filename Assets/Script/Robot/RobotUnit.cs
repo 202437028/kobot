@@ -1,6 +1,7 @@
 using Unity.Behavior;
 using UnityEngine;
 
+[DefaultExecutionOrder(100)]
 [RequireComponent(typeof(BehaviorGraphAgent), typeof(Battery))]
 public class RobotUnit : MonoBehaviour
 {
