@@ -12,5 +12,5 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 9a6f45d12d38db84d9e546ce80459593, type: 3}
   m_Name: BossStats
   m_EditorClassIdentifier: Assembly-CSharp::EnemyStats
-  requiredLand: 3
+  requiredLand: 6
   requiredAir: 0
