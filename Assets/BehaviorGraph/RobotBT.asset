@@ -149,7 +149,7 @@ MonoBehaviour:
   - rid: 4426400015487860960
   - rid: 4426400015487861096
   - rid: 4426400015487861396
-  m_VersionTimestamp: 639319143061056128
+  m_VersionTimestamp: 639326400965732961
   m_SerializedVersion: 3
   m_DebugInfo: {fileID: 1011912571820121844}
   m_RuntimeGraph: {fileID: 6905582869624466381}
@@ -593,7 +593,7 @@ MonoBehaviour:
     - rid: 4426400015487860960
       type: {class: ActionNodeModel, ns: Unity.Behavior, asm: Unity.Behavior.Authoring}
       data:
-        Position: {x: 208.88562, y: 391.55222}
+        Position: {x: 199.28558, y: 393.1522}
         ID:
           m_Value0: 1259941320060965537
           m_Value1: 9357053300263118902
@@ -971,7 +971,7 @@ MonoBehaviour:
         BlackboardGroupReferences: []
         Root:
           rid: 2742633956253368762
-        m_VersionTimestamp: 639319143061056128
+        m_VersionTimestamp: 639326400965732961
     - rid: 4426399993102336494
       type: {class: BlackboardReference, ns: Unity.Behavior, asm: Unity.Behavior}
       data:
