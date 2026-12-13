@@ -941,6 +941,11 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: f3d0a1de43f1d9846b49ac4a43588d97, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::PlayerHealth
+--- !u!4 &457702178 stripped
+Transform:
+  m_CorrespondingSourceObject: {fileID: 1887947684837784894, guid: 93fa3085a76d7fb4284a5113ae29bd5b, type: 3}
+  m_PrefabInstance: {fileID: 7904032560149815920}
+  m_PrefabAsset: {fileID: 0}
 --- !u!1 &490866023
 GameObject:
   m_ObjectHideFlags: 0
@@ -1367,6 +1372,7 @@ GameObject:
   - component: {fileID: 885939134}
   - component: {fileID: 885939133}
   - component: {fileID: 885939136}
+  - component: {fileID: 885939137}
   m_Layer: 0
   m_Name: Main Camera
   m_TagString: MainCamera
@@ -1441,7 +1447,7 @@ Transform:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 885939132}
   serializedVersion: 2
-  m_LocalRotation: {x: 0.22706231, y: -0, z: -0, w: 0.9738803}
+  m_LocalRotation: {x: 0.46174863, y: 0, z: 0, w: 0.8870109}
   m_LocalPosition: {x: 0, y: 4.32, z: -10}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
@@ -1492,6 +1498,22 @@ MonoBehaviour:
     m_VarianceClampScale: 0.9
     m_ContrastAdaptiveSharpening: 0
   m_Version: 2
+--- !u!114 &885939137
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 885939132}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 9209c05b0465ad6408204fbfbf2117d0, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::FollowCamera
+  target: {fileID: 457702178}
+  distance: 14
+  pitch: 55
+  smoothTime: 0.15
 --- !u!1001 &921589503
 PrefabInstance:
   m_ObjectHideFlags: 0

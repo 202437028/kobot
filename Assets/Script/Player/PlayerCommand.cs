@@ -1,3 +1,4 @@
+using System;
 using UnityEngine;
 using UnityEngine.InputSystem;
 using UnityEngine.Serialization;
@@ -12,6 +13,9 @@ public class PlayerCommand : MonoBehaviour
     [SerializeField] LayerMask robotLayer;
 
     readonly Collider[] hits = new Collider[64];
+
+    public event Action Gathered;  // 集合の号令を出した
+    public event Action Attacked;  // 突撃の号令を出した
 
     void OnEnable()
     {
@@ -33,8 +37,8 @@ public class PlayerCommand : MonoBehaviour
 
     void Update()
     {
-        if (gatherAction.action.WasPressedThisFrame()) Gather();
-        if (attackAction.action.WasPressedThisFrame()) AttackCurrentTarget();
+        if (gatherAction.action.WasPressedThisFrame()) { Gather(); Gathered?.Invoke(); }
+        if (attackAction.action.WasPressedThisFrame()) { AttackCurrentTarget(); Attacked?.Invoke(); }
     }
 
     void Gather()
