@@ -12,6 +12,8 @@ public class EnemySwarmSensor : MonoBehaviour
     int robotMask;
     float readyAt;
 
+    public event System.Action Swept; // なぎ払いが発動した瞬間
+
     void Awake()
     {
         profile = GetComponent<EnemyProfile>();
@@ -43,5 +45,9 @@ public class EnemySwarmSensor : MonoBehaviour
     // 必要数に達したら（必要数ちょうども含む）なぎ払う
     public bool ShouldSweep => Time.time >= readyAt && Required > 0 && AttachedCount >= Required;
 
-    public void MarkSwept() => readyAt = Time.time + cooldown;
+    public void MarkSwept()
+    {
+        readyAt = Time.time + cooldown;
+        Swept?.Invoke();
+    }
 }
