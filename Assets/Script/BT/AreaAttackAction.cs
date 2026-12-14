@@ -10,7 +10,7 @@ public partial class AreaAttackAction : Action
 {
     [SerializeReference] public BlackboardVariable<GameObject> Self;
 
-    const float ReachBeyondBody = 1.5f;
+    const float ReachBeyondBody = 3.4f;
     const float TelegraphTime = 0.8f;
 
     EnemyTelegraph telegraph;
