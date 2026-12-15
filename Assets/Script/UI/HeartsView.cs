@@ -1,15 +1,24 @@
-using TMPro;
 using UnityEngine;
+using UnityEngine.UI;
 
 public class HeartsView : MonoBehaviour
 {
     [SerializeField] PlayerHealth player;
-    [SerializeField] TextMeshProUGUI label;
+    [SerializeField] Image[] hearts;     // 左から順に
+    [SerializeField] Sprite fullSprite;
+    [SerializeField] Sprite emptySprite;
 
-    void OnEnable() => player.Damaged += Refresh;   // 購読と
-    void OnDisable() => player.Damaged -= Refresh;  // 解除はペアで
+    void OnEnable() => player.Damaged += Refresh;
+    void OnDisable() => player.Damaged -= Refresh;
 
-    void Start() => Refresh();                      // 最初の表示だけStartで
+    void Start() => Refresh();
 
-    void Refresh() => label.text = $"HP {player.Hearts}/{player.MaxHearts}";
+    void Refresh()
+    {
+        for (int i = 0; i < hearts.Length; i++)
+        {
+            hearts[i].sprite = i < player.Hearts ? fullSprite : emptySprite;
+            hearts[i].enabled = i < player.MaxHearts;
+        }
+    }
 }

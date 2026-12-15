@@ -1,3 +1,4 @@
+using System;
 using System.Collections.Generic;
 using UnityEngine;
 
@@ -8,6 +9,7 @@ public class RobotFormation : MonoBehaviour
     readonly List<GameObject> members = new();
 
     public IReadOnlyList<GameObject> Members => members;
+    public event Action Changed;   // 人数が変わった
 
     // プレイヤーの後方にある、ロボットが集まる点
     public Vector3 RallyPoint
@@ -17,8 +19,13 @@ public class RobotFormation : MonoBehaviour
 
     public void Join(GameObject member)
     {
-        if (!members.Contains(member)) members.Add(member);
+        if (members.Contains(member)) return;
+        members.Add(member);
+        Changed?.Invoke();
     }
 
-    public void Leave(GameObject member) => members.Remove(member);
+    public void Leave(GameObject member)
+    {
+        if (members.Remove(member)) Changed?.Invoke();
+    }
 }
