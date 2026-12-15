@@ -37846,6 +37846,10 @@ PrefabInstance:
       propertyPath: m_Name
       value: GroundEnemy_5
       objectReference: {fileID: 0}
+    - target: {fileID: 8630839318575283577, guid: a9e4618efa7450d4eb3693a3132cd070, type: 3}
+      propertyPath: m_IsActive
+      value: 1
+      objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
