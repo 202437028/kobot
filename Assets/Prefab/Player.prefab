@@ -483,6 +483,7 @@ GameObject:
   - component: {fileID: -8656188494754797302}
   - component: {fileID: 6508959031546034221}
   - component: {fileID: 992060585147782768}
+  - component: {fileID: -8514744158490707316}
   m_Layer: 6
   m_Name: Player
   m_TagString: Player
@@ -749,6 +750,23 @@ MonoBehaviour:
   hitFlashTime: 0.5
   flashPerSec: 6
   offColor: {r: 0.13, g: 0.12, b: 0.1, a: 1}
+--- !u!114 &-8514744158490707316
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 7791820494385563355}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: b1d0a89402b3c1849895ea3442f88483, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::PlayerSoundView
+  command: {fileID: 1860219493879487719}
+  health: {fileID: -8656188494754797302}
+  gatheredClip: {fileID: 8300000, guid: eca0395067824d64491c2bb503ae0038, type: 3}
+  attackedClip: {fileID: 8300000, guid: 2534a9c69d1b681429a4f4dd06b2d7c3, type: 3}
+  damagedClip: {fileID: 8300000, guid: 98a748fe72af69d468c36897061c9df5, type: 3}
 --- !u!1 &8000263366423056720
 GameObject:
   m_ObjectHideFlags: 0

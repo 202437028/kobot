@@ -535,6 +535,7 @@ GameObject:
   - component: {fileID: 6776688694794022976}
   - component: {fileID: 4443982719125730602}
   - component: {fileID: -1170982994407433883}
+  - component: {fileID: 5602372367346507959}
   m_Layer: 8
   m_Name: GroundEnemy
   m_TagString: Untagged
@@ -870,6 +871,25 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::EnemyAlertRelay
   radius: 10
   delay: 0.4
+--- !u!114 &5602372367346507959
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 8630839318575283577}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: c9d314c28dd0e0c4bbffb1a483b13698, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::EnemySoundView
+  health: {fileID: 3626206855064001478}
+  unit: {fileID: 5980360436322018157}
+  telegraph: {fileID: 4306440394901974585}
+  damagedClip: {fileID: 8300000, guid: f6f5998fb3c0f9044a11684c587af864, type: 3}
+  diedClip: {fileID: 8300000, guid: bf60048e1650ee84e9724af750339279, type: 3}
+  alertedClip: {fileID: 8300000, guid: 9cb95bad76823004aa18ae966fcb4557, type: 3}
+  telegraphClip: {fileID: 8300000, guid: b15d41ae039b6e348a787875bcbf73e3, type: 3}
 --- !u!1001 &8974666173098307609
 PrefabInstance:
   m_ObjectHideFlags: 0

@@ -16,6 +16,7 @@ GameObject:
   - component: {fileID: 6572470350289127917}
   - component: {fileID: -5416202796669156248}
   - component: {fileID: -2263724318652308932}
+  - component: {fileID: 544881496692149315}
   m_Layer: 7
   m_Name: LandRobot
   m_TagString: Untagged
@@ -198,6 +199,25 @@ MonoBehaviour:
   animator: {fileID: 1928303033048304882}
   moveThreshold: 0.3
   fadeTime: 0.1
+  screen: {fileID: 0}
+  normalColor: {r: 0.3725, g: 0.8902, b: 1, a: 1}
+  attackColor: {r: 1, g: 0.2, b: 0.2, a: 1}
+  noiseFps: 20
+--- !u!114 &544881496692149315
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1648564193214261303}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: cce34118a99f29d4dafd2dae2ed6ce03, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::RobotSoundView
+  battery: {fileID: -5416202796669156248}
+  depletedClip: {fileID: 8300000, guid: 6e9a2436f6a5e8f40891c23a42eb5d7e, type: 3}
+  rechargedClip: {fileID: 8300000, guid: fa45ed3542f9a5a4892af4f896ccc736, type: 3}
 --- !u!1001 &5451643416522240355
 PrefabInstance:
   m_ObjectHideFlags: 0

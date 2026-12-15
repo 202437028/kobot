@@ -72,6 +72,18 @@ PrefabInstance:
       propertyPath: maxHp
       value: 400
       objectReference: {fileID: 0}
+    - target: {fileID: 5602372367346507959, guid: a9e4618efa7450d4eb3693a3132cd070, type: 3}
+      propertyPath: unit
+      value: 
+      objectReference: {fileID: 3618516642230484149}
+    - target: {fileID: 5602372367346507959, guid: a9e4618efa7450d4eb3693a3132cd070, type: 3}
+      propertyPath: health
+      value: 
+      objectReference: {fileID: 5952580560744842270}
+    - target: {fileID: 5602372367346507959, guid: a9e4618efa7450d4eb3693a3132cd070, type: 3}
+      propertyPath: telegraph
+      value: 
+      objectReference: {fileID: 6560200042064179681}
     - target: {fileID: 7833250046341168051, guid: a9e4618efa7450d4eb3693a3132cd070, type: 3}
       propertyPath: robotCount
       value: 4
@@ -90,3 +102,36 @@ PrefabInstance:
     m_AddedGameObjects: []
     m_AddedComponents: []
   m_SourcePrefab: {fileID: 100100000, guid: a9e4618efa7450d4eb3693a3132cd070, type: 3}
+--- !u!114 &3618516642230484149 stripped
+MonoBehaviour:
+  m_CorrespondingSourceObject: {fileID: 5980360436322018157, guid: a9e4618efa7450d4eb3693a3132cd070, type: 3}
+  m_PrefabInstance: {fileID: 6974122640419758040}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 185614e59d4129f40bc6abdcb4b0a32e, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::EnemyUnit
+--- !u!114 &5952580560744842270 stripped
+MonoBehaviour:
+  m_CorrespondingSourceObject: {fileID: 3626206855064001478, guid: a9e4618efa7450d4eb3693a3132cd070, type: 3}
+  m_PrefabInstance: {fileID: 6974122640419758040}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ca29ef312a160644d9ac71f12c508a2c, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::EnemyHealth
+--- !u!114 &6560200042064179681 stripped
+MonoBehaviour:
+  m_CorrespondingSourceObject: {fileID: 4306440394901974585, guid: a9e4618efa7450d4eb3693a3132cd070, type: 3}
+  m_PrefabInstance: {fileID: 6974122640419758040}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 2c078768de80b644fac71b3ad8e296ba, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::EnemyTelegraph
